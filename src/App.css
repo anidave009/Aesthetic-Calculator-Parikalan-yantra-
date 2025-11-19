@@ -1,38 +1,47 @@
-.App {
-  text-align: center;
+.main-card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.calculator-card{
+    background-color: #1a1a1a; /* Almost black */
+    width:700px;
+    display: flex;
+    flex-direction: column;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.calculator-screen{
+    margin-top:70px;
+    margin-bottom: 50px;
+    margin-left: 60px;
+    width:80%;
+    height:30px;
+    text-align:right;
+    padding:10px;
+    border-radius: 12px;
+    border-color: yellow;
+    border-width: 3px;
+    font-size: larger;
+    font-weight: 600;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.calculator-input{
+margin-bottom: 50px;
 }
-
-.App-link {
-  color: #61dafb;
+.input{
+    display: flex;
+    justify-content:space-evenly;
+    margin-bottom: 20px;
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.button{
+    border-radius: 50%;
+    height:50px;
+    width:80px;
+    background-color: #505050;
+    color: white;
+    border: none;
+    font-size: medium;
+    font-weight: 600;
+}
+.button:hover{
+    background-color: #606060;
 }
